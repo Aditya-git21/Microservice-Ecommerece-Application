@@ -442,12 +442,9 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 👨‍💻 Author
-
-**Aditya**
-
-- GitHub: [@WorkWithAdithya](https://github.com/WorkWithAdithya)
-- Project Link: [https://github.com/WorkWithAdithya/Audify](https://github.com/WorkWithAdithya/Audify)
+## 👤 Author
+**Aditya Amlapure**  
+GitHub: https://github.com/Aditya-git21
 
 ---
 
